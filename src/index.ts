@@ -236,9 +236,13 @@ server.registerTool(
         .boolean()
         .optional()
         .describe("Set true to run the SMTP catch-all probe. The Apify platform blocks outbound port 25, so on Apify the probe returns unknown; leave it off unless you run the actor where port 25 is open. Default: false."),
+      check_auth_extras: z
+        .boolean()
+        .optional()
+        .describe("Set true to also read each domain's BIMI record and logo, MTA-STS policy mode, and TLS-RPT record (bimi_present, bimi_logo_url, mta_sts_mode, tls_rpt_present). No extra charge. Default: false."),
     },
   },
-  async ({ domain, domains, batchSize, skipCache, attempt_catch_all, max_charge_usd }) => {
+  async ({ domain, domains, batchSize, skipCache, attempt_catch_all, check_auth_extras, max_charge_usd }) => {
     if (
       (domain === undefined || domain === "") &&
       (!Array.isArray(domains) || domains.length === 0)
@@ -251,7 +255,7 @@ server.registerTool(
     return runActor(
       "0tVgxI7A6o9jMlxmc",
       "Domain Deliverability Checker",
-      compact({ max_charge_usd, domain, domains, batchSize, skipCache, attempt_catch_all }),
+      compact({ max_charge_usd, domain, domains, batchSize, skipCache, attempt_catch_all, check_auth_extras }),
     );
   },
 );

@@ -69,6 +69,7 @@ Get your token at https://console.apify.com/account/integrations, paste it in, a
 - `domains` (array): list of bare domains for batch processing. Takes precedence over `domain`.
 - `batchSize` (integer): how many domains from the list are audited at the same time. 1 to 10. Default 5.
 - `skipCache` (boolean): ignore the 24 hour result cache and audit again now, for example right after a DNS change. Default false.
+- `check_auth_extras` (boolean): also read BIMI, MTA-STS mode, and TLS-RPT for each domain. Off by default, no extra charge.
 - `attempt_catch_all` (boolean): run the SMTP catch-all probe. Off by default; the Apify platform blocks port 25, so it returns unknown there.
 
 ## Output
