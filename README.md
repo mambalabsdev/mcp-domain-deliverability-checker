@@ -6,6 +6,8 @@
 
 An MCP server that exposes the Mamba Labs Domain Deliverability Checker as a single tool. Install one package and give your MCP client a way to audit any domain's email deliverability and DNS health, wrapping the Mamba Labs actor on Apify and returning Clay-ready flat JSON.
 
+![Domain Deliverability Checker output sample](docs/screenshots/domain-deliverability-checker.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
