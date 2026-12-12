@@ -1,7 +1,7 @@
 {
   "name": "mamba-domain-deliverability-checker",
   "displayName": "Domain Deliverability Checker",
-  "version": "1.2.1",
+  "version": "1.2.3",
   "description": "MCP server for the Mamba Labs Domain Deliverability Checker actor on Apify. Audit a domain's email deliverability: SPF, DKIM, DMARC, MX, mail provider, catch-all, blacklist, domain age, and a 0 to 100 health score. Clay-ready output.",
   "author": {
     "name": "Mamba Labs",
@@ -37,7 +37,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-domain-deliverability-checker@1.2.1"
+        "@mambalabsdev/mcp-domain-deliverability-checker@1.2.3"
       ],
       "env": {
         "APIFY_TOKEN": "${user_config.apify_token}"

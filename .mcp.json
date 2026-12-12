@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-domain-deliverability-checker@1.2.1"
+        "@mambalabsdev/mcp-domain-deliverability-checker@1.2.3"
       ],
       "env": {
         "APIFY_TOKEN": "your-apify-token"
